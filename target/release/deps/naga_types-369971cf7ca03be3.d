@@ -1,0 +1,11 @@
+C:\Users\Admin\Documents\OpenDB\target\release\deps\naga_types-369971cf7ca03be3.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\glsl.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\hlsl.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\msl.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\spv.rs
+
+C:\Users\Admin\Documents\OpenDB\target\release\deps\libnaga_types-369971cf7ca03be3.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\glsl.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\hlsl.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\msl.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\spv.rs
+
+C:\Users\Admin\Documents\OpenDB\target\release\deps\libnaga_types-369971cf7ca03be3.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\glsl.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\hlsl.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\msl.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\spv.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\glsl.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\hlsl.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\msl.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\naga-types-30.0.2\src\spv.rs:

@@ -1,0 +1,1 @@
+C:\Users\Admin\Documents\OpenDB\target\release\sqlite-viewer.exe: C:\Users\Admin\Documents\OpenDB\src\app.rs C:\Users\Admin\Documents\OpenDB\src\db.rs C:\Users\Admin\Documents\OpenDB\src\main.rs C:\Users\Admin\Documents\OpenDB\src\theme.rs

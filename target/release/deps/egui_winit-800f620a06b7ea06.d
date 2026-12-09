@@ -1,0 +1,11 @@
+C:\Users\Admin\Documents\OpenDB\target\release\deps\egui_winit-800f620a06b7ea06.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\clipboard.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\dropped_file.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\safe_area.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\window_settings.rs
+
+C:\Users\Admin\Documents\OpenDB\target\release\deps\libegui_winit-800f620a06b7ea06.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\clipboard.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\dropped_file.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\safe_area.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\window_settings.rs
+
+C:\Users\Admin\Documents\OpenDB\target\release\deps\libegui_winit-800f620a06b7ea06.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\clipboard.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\dropped_file.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\safe_area.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\window_settings.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\clipboard.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\dropped_file.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\safe_area.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\egui-winit-0.38.0\src\window_settings.rs:
